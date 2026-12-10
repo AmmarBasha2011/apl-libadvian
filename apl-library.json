@@ -3,7 +3,7 @@
  "package": "libadvian",
  "version": "1.0.0",
  "title": "مكتبة libadvian للغة APL",
- "description": "مكتبة libadvian للغة APL. كلمات عربية للغة APL تلف حزمة libadvian.",
+ "description": "أدوات مساعدة صغيرة متنوّعة بأسماء عربية: تحويل المعرّفات وترميز Base64.",
  "entry": "libadvian_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
